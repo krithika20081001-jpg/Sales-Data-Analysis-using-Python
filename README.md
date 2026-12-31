@@ -1,2 +1,2 @@
 # Sales-Data-Analyzer-using-Python
-Python-based sales data analysis project using Pandas, NumPy, and Matplotlib to analyze sales trends, calculate revenue, identify top-selling products, and visualize business insights through charts and graphs.
+An interactive Sales Data Analysis project using Python, Pandas, NumPy, Matplotlib, and Seaborn to analyze sales performance, identify top-selling products, understand revenue trends, and visualize business insights for better data-driven decision-making.
